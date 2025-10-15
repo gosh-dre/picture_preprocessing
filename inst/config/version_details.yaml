@@ -1,0 +1,12 @@
+one:
+- data_dir: "DataExtraction"
+- real_data: "CSVs"
+- prepros_real_data: "PreprocessedCSV"
+- dummy_data: "DummyCSVs"
+- prepros_dummy_data: "DummyPreprocessedCSV"
+two:
+- data_dir: ""
+- real_data: ""
+- prepros_real_data: "PreprocessedCSV"
+- dummy_data: "log/DummyCSVs"
+- prepros_dummy_data: "DummyPreprocessedCSV"

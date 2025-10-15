@@ -1,0 +1,32 @@
+project:
+  name: "test"
+  concept_ids:
+    - 111111
+  start_date: "2023-05-31"
+  end_date: "2025-06-30"
+  external_data_dir: ""
+  output_folder: ""
+  table:
+    patients:
+      - person_id
+      - birth_date
+      - sex_name
+      - ethnicity_name
+      - ethnicity_nat_code
+      - death_date
+      - deceased_flag
+    condition_occurrence:
+      - person_id
+      - condition_start_date
+      - condition_end_date
+      - condition_source_value
+      - concept_name
+      - icd10_category_code
+      - icd10_chapter
+      - icd10_section
+    procedure_occurrence:
+      - person_id
+      - procedure_datetime
+      - procedure_end_datetime
+      - procedure_source_value
+      - concept_name

@@ -1,0 +1,11 @@
+default:
+  root_path: ""
+  external_data_dir: ""
+  rdv_code_lookup: ""
+  version: 2
+  folders:
+    - ""
+  pii_cols:
+    - ""
+  omop:
+    empyema: "example_omop.yaml"

@@ -1,0 +1,10 @@
+default:
+  root_path: ""
+  external_data_dir: ""
+  test_root_path: ""
+  rdv_code_lookup: ""
+  version: 1
+  folders: "TestData"
+  pii_cols: "hospital_no"
+  omop:
+    empyema:
